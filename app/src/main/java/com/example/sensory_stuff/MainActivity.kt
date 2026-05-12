@@ -68,19 +68,7 @@ class MainActivity : ComponentActivity() {
                     )
                 }
 
-              /*  Box(
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .background(
-                            if(isDark) Color.DarkGray else Color.White
-                        ),
-                    contentAlignment = Alignment.Center
-                ){
-                    Text(
-                        text = "X: $x \nY: $y \nZ: $z",
-                        color = if(isDark) Color.White else Color.DarkGray
-                    )
-                } */
+
             }
         }
     }
